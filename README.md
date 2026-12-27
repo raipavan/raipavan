@@ -3,7 +3,8 @@
 **Full-Stack & AI Engineer** · TypeScript · React / Next.js · Node.js · PostgreSQL · Go
 
 [![GitHub](https://img.shields.io/badge/GitHub-@raipavan-181717?style=flat-square&logo=github)](https://github.com/raipavan)
-[![Email](https://img.shields.io/badge/Email-pavan%40parrophins.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:pavan@parrophins.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pavankumar--rai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavankumar-rai)
+[![Email](https://img.shields.io/badge/Email-pavan%40parrophins.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pavan@parrophins.com)
 
 - Building production full-stack web applications with TypeScript, React, Next.js, Node.js, and PostgreSQL.
 - Working on AI/LLM tooling, structured outputs, and reliable agent integrations.
