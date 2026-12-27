@@ -15,7 +15,7 @@
 ## Open Source Contributions
 
 - **[langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)** — [PR #12664](https://github.com/langchain-ai/langchainjs/pull/12664): Added runtime Zod and Standard Schema validation to `ChatBedrockConverse.withStructuredOutput` (`@langchain/aws`) via `createFunctionCallingParser` with 6 regression unit tests.
-- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** — [Issue #71819](https://github.com/freeCodeCamp/freeCodeCamp/issues/71819): Improved Daily Coding Challenge archive calendar accessibility (`a11y`) for screen readers and added HTTP `!response.ok` handling with Vitest component tests.
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** — [PR #72174](https://github.com/freeCodeCamp/freeCodeCamp/pull/72174): Improved Daily Coding Challenge archive calendar accessibility (`a11y`) for screen readers and added HTTP `!response.ok` handling with Vitest component tests.
 
 ---
 
